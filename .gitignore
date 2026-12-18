@@ -1,0 +1,7 @@
+# sandbox2 (abigail-v-patel) local ignores
+.obsidian/workspace.json
+.DS_Store
+.env.local
+*.log
+dist/
+*.swp
